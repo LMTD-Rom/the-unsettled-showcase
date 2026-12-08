@@ -2,6 +2,8 @@
 
 # The Unsettled - Episode 1: The Ashwood Tapes
 
+**English** | [Bahasa Indonesia](README.id.md)
+
 A closing shift at Nova Video turns into psychological stealth horror.
 
 **[Download for Windows on itch.io](https://lmtd-studio.itch.io/the-unsettled-episode-1-the-ashwood-tapes)**
